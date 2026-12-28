@@ -7,7 +7,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 
 [[package]]
 name = "bpaf"
-version = "0.9.26"
+version = "0.9.29"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 
 [[package]]
@@ -27,7 +27,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 dependencies = [
  "ciborium-io 0.2.2 (registry+https://github.com/rust-lang/crates.io-index)",
  "ciborium-ll 0.2.2 (registry+https://github.com/rust-lang/crates.io-index)",
- "serde 1.0.228 (registry+https://github.com/rust-lang/crates.io-index)",
+ "serde 1.0.230 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -46,17 +46,17 @@ dependencies = [
 
 [[package]]
 name = "criterion2"
-version = "3.0.5"
+version = "3.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 dependencies = [
- "bpaf 0.9.26 (registry+https://github.com/rust-lang/crates.io-index)",
+ "bpaf 0.9.29 (registry+https://github.com/rust-lang/crates.io-index)",
  "cast 0.3.0 (registry+https://github.com/rust-lang/crates.io-index)",
  "ciborium 0.2.2 (registry+https://github.com/rust-lang/crates.io-index)",
  "num-traits 0.2.19 (registry+https://github.com/rust-lang/crates.io-index)",
  "oorandom 11.1.5 (registry+https://github.com/rust-lang/crates.io-index)",
  "rayon 1.12.0 (registry+https://github.com/rust-lang/crates.io-index)",
- "serde 1.0.228 (registry+https://github.com/rust-lang/crates.io-index)",
- "serde_json 1.0.150 (registry+https://github.com/rust-lang/crates.io-index)",
+ "serde 1.0.230 (registry+https://github.com/rust-lang/crates.io-index)",
+ "serde_json 1.0.157 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -160,40 +160,40 @@ dependencies = [
 
 [[package]]
 name = "serde"
-version = "1.0.228"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 dependencies = [
- "serde_core 1.0.228 (registry+https://github.com/rust-lang/crates.io-index)",
- "serde_derive 1.0.228 (registry+https://github.com/rust-lang/crates.io-index)",
+ "serde_core 1.0.230 (registry+https://github.com/rust-lang/crates.io-index)",
+ "serde_derive 1.0.230 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "serde_core"
-version = "1.0.228"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 dependencies = [
- "serde_derive 1.0.228 (registry+https://github.com/rust-lang/crates.io-index)",
+ "serde_derive 1.0.230 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "serde_derive"
-version = "1.0.228"
+version = "1.0.230"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 dependencies = [
  "proc-macro2 1.0.106 (registry+https://github.com/rust-lang/crates.io-index)",
  "quote 1.0.46 (registry+https://github.com/rust-lang/crates.io-index)",
- "syn 2.0.118 (registry+https://github.com/rust-lang/crates.io-index)",
+ "syn 3.0.12 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
 name = "serde_json"
-version = "1.0.150"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 dependencies = [
  "itoa 1.0.18 (registry+https://github.com/rust-lang/crates.io-index)",
  "memchr 2.8.3 (registry+https://github.com/rust-lang/crates.io-index)",
- "serde 1.0.228 (registry+https://github.com/rust-lang/crates.io-index)",
- "serde_core 1.0.228 (registry+https://github.com/rust-lang/crates.io-index)",
+ "serde 1.0.230 (registry+https://github.com/rust-lang/crates.io-index)",
+ "serde_core 1.0.230 (registry+https://github.com/rust-lang/crates.io-index)",
  "zmij 1.0.21 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
@@ -208,10 +208,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "syn"
+version = "3.0.12"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+dependencies = [
+ "proc-macro2 1.0.106 (registry+https://github.com/rust-lang/crates.io-index)",
+ "quote 1.0.46 (registry+https://github.com/rust-lang/crates.io-index)",
+ "unicode-ident 1.0.24 (registry+https://github.com/rust-lang/crates.io-index)",
+]
+
+[[package]]
 name = "unicode-id"
 version = "0.3.7"
 dependencies = [
- "criterion2 3.0.5 (registry+https://github.com/rust-lang/crates.io-index)",
+ "criterion2 3.2.0 (registry+https://github.com/rust-lang/crates.io-index)",
 ]
 
 [[package]]
@@ -244,13 +254,13 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 
 [metadata]
 "checksum autocfg 1.5.1 (registry+https://github.com/rust-lang/crates.io-index)" = "f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53"
-"checksum bpaf 0.9.26 (registry+https://github.com/rust-lang/crates.io-index)" = "0b86829876e7e200161a5aa6ea688d46c32d64d70ee3100127790dde84688d6e"
+"checksum bpaf 0.9.29 (registry+https://github.com/rust-lang/crates.io-index)" = "6ec87bdee42abd2534b8afb7b92086347dfff18e9c87751a7d25b062b33e87b4"
 "checksum cast 0.3.0 (registry+https://github.com/rust-lang/crates.io-index)" = "37b2a672a2cb129a2e41c10b1224bb368f9f37a2b16b612598138befd7b37eb5"
 "checksum cfg-if 1.0.4 (registry+https://github.com/rust-lang/crates.io-index)" = "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801"
 "checksum ciborium 0.2.2 (registry+https://github.com/rust-lang/crates.io-index)" = "42e69ffd6f0917f5c029256a24d0161db17cea3997d185db0d35926308770f0e"
 "checksum ciborium-io 0.2.2 (registry+https://github.com/rust-lang/crates.io-index)" = "05afea1e0a06c9be33d539b876f1ce3692f4afea2cb41f740e7743225ed1c757"
 "checksum ciborium-ll 0.2.2 (registry+https://github.com/rust-lang/crates.io-index)" = "57663b653d948a338bfb3eeba9bb2fd5fcfaecb9e199e87e1eda4d9e8b240fd9"
-"checksum criterion2 3.0.5 (registry+https://github.com/rust-lang/crates.io-index)" = "c05b34b35eab2582f4aa64f19d973691ba520ef499916322575403c55da3b1c9"
+"checksum criterion2 3.2.0 (registry+https://github.com/rust-lang/crates.io-index)" = "efd95562f1e60d568eba4ac77e3a38677e69af64002f5d99a0ab1b9b97a0b01f"
 "checksum crossbeam-deque 0.8.7 (registry+https://github.com/rust-lang/crates.io-index)" = "5181e0de7b61eb03a81e347d6dd8797bae9da5146707b51077e2d71a54ec0ceb"
 "checksum crossbeam-epoch 0.9.20 (registry+https://github.com/rust-lang/crates.io-index)" = "2d6914041f254d6e9176c01941b21115dcfb7089e55135a35411081bd106ef3f"
 "checksum crossbeam-utils 0.8.22 (registry+https://github.com/rust-lang/crates.io-index)" = "61803da095bee82a81bb1a452ecc25d3b2f1416d1897eb86430c6159ef717c17"
@@ -265,11 +275,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 "checksum quote 1.0.46 (registry+https://github.com/rust-lang/crates.io-index)" = "dfbc457d0c7a0759a614551b11a6409e5951f6c7537be1f1b7682b9ae9230368"
 "checksum rayon 1.12.0 (registry+https://github.com/rust-lang/crates.io-index)" = "fb39b166781f92d482534ef4b4b1b2568f42613b53e5b6c160e24cfbfa30926d"
 "checksum rayon-core 1.13.0 (registry+https://github.com/rust-lang/crates.io-index)" = "22e18b0f0062d30d4230b2e85ff77fdfe4326feb054b9783a3460d8435c8ab91"
-"checksum serde 1.0.228 (registry+https://github.com/rust-lang/crates.io-index)" = "9a8e94ea7f378bd32cbbd37198a4a91436180c5bb472411e48b5ec2e2124ae9e"
-"checksum serde_core 1.0.228 (registry+https://github.com/rust-lang/crates.io-index)" = "41d385c7d4ca58e59fc732af25c3983b67ac852c1a25000afe1175de458b67ad"
-"checksum serde_derive 1.0.228 (registry+https://github.com/rust-lang/crates.io-index)" = "d540f220d3187173da220f885ab66608367b6574e925011a9353e4badda91d79"
-"checksum serde_json 1.0.150 (registry+https://github.com/rust-lang/crates.io-index)" = "e8014e44b4736ed0538adeecded0fce2a272f22dc9578a7eb6b2d9993c74cfb9"
+"checksum serde 1.0.230 (registry+https://github.com/rust-lang/crates.io-index)" = "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9"
+"checksum serde_core 1.0.230 (registry+https://github.com/rust-lang/crates.io-index)" = "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28"
+"checksum serde_derive 1.0.230 (registry+https://github.com/rust-lang/crates.io-index)" = "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e"
+"checksum serde_json 1.0.157 (registry+https://github.com/rust-lang/crates.io-index)" = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 "checksum syn 2.0.118 (registry+https://github.com/rust-lang/crates.io-index)" = "1b9ae57f904213ebb649ce6895b8a66c66f0203b9319718f69a5612a065b1422"
+"checksum syn 3.0.12 (registry+https://github.com/rust-lang/crates.io-index)" = "b72eeaa69e2cd64084ba427a92c2838858189ee7942021345e2e5cedf20f3ae5"
 "checksum unicode-ident 1.0.24 (registry+https://github.com/rust-lang/crates.io-index)" = "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75"
 "checksum zerocopy 0.8.54 (registry+https://github.com/rust-lang/crates.io-index)" = "b7cbbc0a705a0fd05cc3676525980d2bf5a9bc4adac6d6475209a7887cf59d19"
 "checksum zerocopy-derive 0.8.54 (registry+https://github.com/rust-lang/crates.io-index)" = "e2e817b7b52d0c7358d3246da9d69935ebb18116b2b102b4230dac079b4862f5"
